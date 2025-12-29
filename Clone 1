@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MelBet Agent</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Earn With MelBet</h1>
+  <p>Become an agent, help deposits & withdrawals and earn commission.</p>
+  <a href="#apply" class="btn primary">Become an Agent</a>
+</header>
+
+<section class="section about">
+  <h2>Who Is a MelBet Agent?</h2>
+  <p>A MelBet agent earns commission by helping players with deposits and withdrawals using the TeamCash app.</p>
+</section>
+
+<section class="section how-to">
+  <h2>How to Become an Agent</h2>
+  <ol>
+    <li>Pass verification & get agent status</li>
+    <li>Register on MelBet & make initial deposit</li>
+    <li>Install the TeamCash Android app</li>
+    <li>Top up players’ accounts</li>
+  </ol>
+</section>
+
+<section class="section benefits">
+  <h2>Benefits of Being an Agent</h2>
+  <ul>
+    <li>Commission on every transaction</li>
+    <li>Personal mobile dashboard</li>
+    <li>Access to TeamCash app tools</li>
+    <li>Earn from $100 startup</li>
+  </ul>
+</section>
+
+<section id="apply" class="section apply-form">
+  <h2>Apply Now</h2>
+  <form action="#" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="tel" name="phone" placeholder="Phone Number">
+    <button type="submit" class="btn primary">Submit Application</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© 2025 MelBet Agent Program</p>
+</footer>
+
+</body>
+</html>
